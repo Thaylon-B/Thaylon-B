@@ -32,7 +32,7 @@
 ## 🚀 learning now
 
 <div align="left">
-  <img height="40" src="https://skillicons.dev/icons?i=php,laravel" />
+  <img height="40" src="https://skillicons.dev/icons?i=php,laravel,dart,flutter" />
 </div>
 
 ## 🔗 Contact me
